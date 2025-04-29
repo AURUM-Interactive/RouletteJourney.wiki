@@ -5,7 +5,7 @@ Health is tracked by a public integer in the _PlayerMain_ script. This variable 
 ### Methods
 _PlayerMain_: **void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_.
 ### Notes
-Looking for the information about the health UI and how it works? See the [UI](https://github.com/AURUM-Interactive/RouletteJourney/wiki/UI) page.
+Looking for the information about the health UI and how it works? See the [UI#player-health-mana-ui](https://github.com/AURUM-Interactive/RouletteJourney/wiki/UI#player-health-mana-ui).
 
 ## Mana
 This section covers how the player mana system works and how other scripts should interact with the _PlayerMain_ script.
