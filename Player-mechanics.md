@@ -3,7 +3,7 @@ This section covers how the player health system works and how other scripts sho
 ### Scripts
 **PlayerMain**
 ### Description
-Health is tracked by a public integer in the _PlayerMain_ script. This variable is read-only and should not be changed directly by other scripts, if for example another script wants the player to take damage, it should call the _TakeDamage()_ method in the _PlayerMain_ script to lower the players health, thereby maintaining encapsulation. If player health reaches 0, the player dies - the health value is locked to 0 and health regeneration is disabled and the player loses control over their character (this is achieved by disabling the corresponding scripts for player movement [Player Mechanics#Movement](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Player-mechanics#movement) and weapon use).
+Health is tracked by a public integer in the _PlayerMain_ script. This variable is read-only and should not be changed directly by other scripts, if for example another script wants the player to take damage, it should call the _TakeDamage()_ method in the _PlayerMain_ script to lower the players health, thereby maintaining encapsulation. If player health reaches 0, the player dies - the health value is locked to 0 and health regeneration is disabled and the player loses control over their character (this is achieved by disabling the corresponding scripts for player movement ([Player Mechanics#Movement](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Player-mechanics#movement)) and weapon use ([Weapon System](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Weapon-System))).
 ### Methods
 _PlayerMain_: **void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_.
 ### Notes
