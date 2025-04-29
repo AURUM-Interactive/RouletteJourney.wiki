@@ -1,5 +1,7 @@
 ## Health
-This section covers how the player health system works and how other scripts should interact with the _PlayerMain_ script.
+This section covers how the player health system works and how other scripts should interact with the _PlayerMain_ script in this regard.
+### Scripts
+**PlayerMain**
 ### Description
 Health is tracked by a public integer in the _PlayerMain_ script. This variable is read-only and should not be changed directly by other scripts, if for example another script wants the player to take damage, it should call the _TakeDamage()_ method in the _PlayerMain_ script to lower the players health, thereby maintaining encapsulation.
 ### Methods
@@ -9,6 +11,8 @@ Looking for the information about the health UI and how it works? See the [UI#pl
 
 ## Mana
 This section covers how the player mana system works and how other scripts should interact with the _PlayerMain_ script.
+### Scripts
+**PlayerMain**
 ### Description
 Mana is tracked by a public integer in the _PlayerMain_ script. Scripts that want to change this value may directly change the variable value _(subject to change in the future, should instead be handled by a setter or other method to maintain encapsulation)_.
 ### Notes
