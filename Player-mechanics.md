@@ -1,11 +1,13 @@
 ## Health
-This section covers how the player health system works and other scripts should interact with the _PlayerMain_ script.
+This section covers how the player health system works and how other scripts should interact with the _PlayerMain_ script.
 ### Description
 Health is tracked by a public integer in the _PlayerMain_ script. This variable is read-only and should not be changed directly by other scripts, if for example another script wants the player to take damage, it should call the _TakeDamage()_ method in the _PlayerMain_ script to lower the players health, thereby maintaining encapsulation.
 ### Methods
 _PlayerMain_: **void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_.
 
 ## Mana
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere erat ut purus accumsan, eget porta eros vulputate. Nunc posuere congue est, in luctus magna tincidunt sed. Nullam at nisi a sem tincidunt luctus. Etiam accumsan mauris vitae turpis condimentum pulvinar sed porta urna. Suspendisse consectetur magna ac dolor imperdiet, id imperdiet turpis aliquam. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed non blandit nisl. Etiam a ullamcorper sapien. Mauris iaculis nulla sem, vitae ultrices ex scelerisque quis. Pellentesque quis dictum quam. Integer at tellus vel nunc aliquet scelerisque. Etiam vitae dui purus.
+This section covers how the player mana system works and how other scripts should interact with the _PlayerMain_ script.
+### Description
+Mana is tracked by a public integer in the _PlayerMain_ script. Scripts that want to change this value may directly change the variable value _(subject to change in the future, should instead be handled by a setter or other method to maintain encapsulation)_.
 ## Poker chip currency
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere erat ut purus accumsan, eget porta eros vulputate. Nunc posuere congue est, in luctus magna tincidunt sed. Nullam at nisi a sem tincidunt luctus. Etiam accumsan mauris vitae turpis condimentum pulvinar sed porta urna. Suspendisse consectetur magna ac dolor imperdiet, id imperdiet turpis aliquam. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed non blandit nisl. Etiam a ullamcorper sapien. Mauris iaculis nulla sem, vitae ultrices ex scelerisque quis. Pellentesque quis dictum quam. Integer at tellus vel nunc aliquet scelerisque. Etiam vitae dui purus.
