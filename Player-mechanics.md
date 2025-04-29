@@ -4,7 +4,7 @@ This section covers how the player health system works and other scripts should 
 Health is tracked by a public integer in the _PlayerMain_ script. This variable is read-only and should not be changed directly by other scripts, if for example another script wants the player to take damage, it should call the _TakeDamage()_ method in the _PlayerMain_ script to lower the players health, thereby maintaining encapsulation.
 ### Methods
 _PlayerMain_:
-**void TakeDamage(int damageAmount)**
+**void TakeDamage(int damageAmount)**\n
 Decreases the health value by _damageAmount_.
 
 ## Mana
