@@ -3,7 +3,7 @@ This section covers how the player health system works and how other scripts sho
 ### Scripts
 **PlayerMain**
 ### Description
-Health is tracked by a public integer in the _PlayerMain_ script. This variable is read-only and should not be changed directly by other scripts, if for example another script wants the player to take damage, it should call the _TakeDamage()_ method in the _PlayerMain_ script to lower the players health, thereby maintaining encapsulation.
+Health is tracked by a public integer in the _PlayerMain_ script. This variable is read-only and should not be changed directly by other scripts, if for example another script wants the player to take damage, it should call the _TakeDamage()_ method in the _PlayerMain_ script to lower the players health, thereby maintaining encapsulation. If player health reaches 0, the player dies - the health value is locked to 0 and health regeneration is disabled.
 ### Methods
 _PlayerMain_: **void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_.
 ### Notes
