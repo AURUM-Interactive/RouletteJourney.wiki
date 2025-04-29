@@ -14,9 +14,10 @@ This section covers how the player mana system works and how other scripts shoul
 ### Scripts
 **PlayerMain**
 ### Description
-Mana is tracked by a public integer in the _PlayerMain_ script. Scripts that want to change this value may directly change the variable value _(subject to change in the future, should instead be handled by a setter or other method to maintain encapsulation)_.
+Mana is tracked by a public integer in the _PlayerMain_ script. This value is intended to be used as a recharging "currency" for using weapons and their special abilities. Scripts that want to change this value may directly change the variable value _(subject to change in the future, should instead be handled by a setter or other method to maintain encapsulation)_.
 ### Notes
 Looking for the information about the mana UI and how it works? See the [UI#player-health-mana-ui](https://github.com/AURUM-Interactive/RouletteJourney/wiki/UI#player-health-mana-ui).
+Looking for information about the weapon system? See [Weapon System](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Weapon-System).
 
 ## Movement
 This section covers how the player movement system works and how other scripts should interact with the _PlayerController_ script.
