@@ -17,5 +17,12 @@ This section covers how the player mana system works and how other scripts shoul
 Mana is tracked by a public integer in the _PlayerMain_ script. Scripts that want to change this value may directly change the variable value _(subject to change in the future, should instead be handled by a setter or other method to maintain encapsulation)_.
 ### Notes
 Looking for the information about the mana UI and how it works? See the [UI#player-health-mana-ui](https://github.com/AURUM-Interactive/RouletteJourney/wiki/UI#player-health-mana-ui).
+
+## Movement
+This section covers how the player movement system works and how other scripts should interact with the _PlayerController_ script.
+### Description
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere erat ut purus accumsan, eget porta eros vulputate. Nunc posuere congue est, in luctus magna tincidunt sed. Nullam at nisi a sem tincidunt luctus. Etiam accumsan mauris vitae turpis condimentum pulvinar sed porta urna. Suspendisse consectetur magna ac dolor imperdiet, id imperdiet turpis aliquam. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed non blandit nisl. Etiam a ullamcorper sapien. Mauris iaculis nulla sem, vitae ultrices ex scelerisque quis. Pellentesque quis dictum quam. Integer at tellus vel nunc aliquet scelerisque. Etiam vitae dui purus.
+### Notes
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ## Poker chip currency
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere erat ut purus accumsan, eget porta eros vulputate. Nunc posuere congue est, in luctus magna tincidunt sed. Nullam at nisi a sem tincidunt luctus. Etiam accumsan mauris vitae turpis condimentum pulvinar sed porta urna. Suspendisse consectetur magna ac dolor imperdiet, id imperdiet turpis aliquam. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed non blandit nisl. Etiam a ullamcorper sapien. Mauris iaculis nulla sem, vitae ultrices ex scelerisque quis. Pellentesque quis dictum quam. Integer at tellus vel nunc aliquet scelerisque. Etiam vitae dui purus.
