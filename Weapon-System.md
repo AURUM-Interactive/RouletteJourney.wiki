@@ -1,2 +1,16 @@
+## General Use
+This section covers the idea behind the weapon systems and the how it is intended to be used.
+### Description
+It is intended that weapons are implemented by attaching a GameObject with all of the weapon behaviour scripts attached to it on the player GameObject and enabling/disabling it when needed. This is to ensure maximum flexibility when implementing how weapons in-game work.
+
 ## Throwable Poker Cards
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere erat ut purus accumsan, eget porta eros vulputate. Nunc posuere congue est, in luctus magna tincidunt sed. Nullam at nisi a sem tincidunt luctus. Etiam accumsan mauris vitae turpis condimentum pulvinar sed porta urna. Suspendisse consectetur magna ac dolor imperdiet, id imperdiet turpis aliquam. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed non blandit nisl. Etiam a ullamcorper sapien. Mauris iaculis nulla sem, vitae ultrices ex scelerisque quis. Pellentesque quis dictum quam. Integer at tellus vel nunc aliquet scelerisque. Etiam vitae dui purus.
+This section covers how throwable poker cards work.
+### Scripts
+**PlayerMain**
+### Description
+The throwable poker card weapon is made up of two scripts named _ThrowableCardController.cs_ and _ProjectileScript.cs_. _ThrowableCardController.cs_ is responsible for reading player input and when a the player presses a attack button (Mouse 1/2), making the actual weapon attack happen by instantiating poker card projectiles in the direction of the mouse. _ProjectileScript.cs_ is responsible for the behaviour of a single poker card projectile.
+### Methods
+_ThrowableCardController.cs_: **void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_.
+_ProjectileScript.cs_: **void ModifyDamageMultiplicative(float damageCoefficient)** - Modifies the poker card's damage multiplicatively, e.g. if the base damage of a projectile is 10, and _damageCoefficient_ is 2, then the resulting final damage value would be 10 * 2 = 20.
+### Notes
+Looking for the information about the health UI and how it works? See the [UI#player-health-mana-ui](https://github.com/AURUM-Interactive/RouletteJourney/wiki/UI#player-health-mana-ui).
