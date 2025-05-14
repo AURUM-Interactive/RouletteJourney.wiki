@@ -8,7 +8,8 @@ None.
 ### Description
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere erat ut purus accumsan, eget porta eros vulputate. Nunc posuere congue est, in luctus magna tincidunt sed. Nullam at nisi a sem tincidunt luctus. Etiam accumsan mauris vitae turpis condimentum pulvinar sed porta urna. Suspendisse consectetur magna ac dolor imperdiet, id imperdiet turpis aliquam. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed non blandit nisl. Etiam a ullamcorper sapien. Mauris iaculis nulla sem, vitae ultrices ex scelerisque quis. Pellentesque quis dictum quam. Integer at tellus vel nunc aliquet scelerisque. Etiam vitae dui purus.
 ### Notes
-See [PlayerMechanics#Health](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Player-mechanics#health) for information about the health system.
+See [Player mechanics#Health](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Player-mechanics#health) for information about the health system.<br>
+See [Player mechanics#Mana](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Player-mechanics#mana) for information about the mana system.
 ## Poker chip counter
 ### Scripts
 None.
