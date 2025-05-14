@@ -8,5 +8,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere era
 The poker chip counter works by constantly checking the value of _ChipCount_ in the _PlayerMain.cs_ script applied on the Player character. As the player's chip count changes, the counter value changes to match.
 ## Damage Pop-ups
 Damage pop-ups should be instantiated by the gameObject dealing the damage, e.g. in the case of a card hitting the enemy, the card is responsible for instantiating the damage pop-up via it's own script. Usage is as follows: <br>
-* Instantiate damage pop-up prefab at the position needed by using the _Instatiate()_ method; <br>
-* Modify the text in the pop-up by getting the _TextMeshPro_ component on the damage pop-up and changing the text value.<br>
+1. Instantiate damage pop-up prefab at the position needed by using the _Instatiate()_ method; <br>
+2. Modify the text in the pop-up by getting the _TextMeshPro_ component on the damage pop-up and changing the text value.<br>
