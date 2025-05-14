@@ -16,7 +16,7 @@ None.
 ### Description
 The poker chip counter works by constantly checking the value of _ChipCount_ in the _PlayerMain.cs_ script applied on the Player character. As the player's chip count changes, the counter value changes to match.
 ### Notes
-
+See [Player mechanics#Poker chip currency](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Player-mechanics#poker-chip-currency) for information about the currency system.
 # Damage Pop-ups
 ### Scripts
 _DamagePopUpScript.cs_
