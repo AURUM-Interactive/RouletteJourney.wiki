@@ -10,8 +10,10 @@ This section covers how throwable poker cards work.
 ### Description
 The throwable poker card weapon is made up of two scripts named _ThrowableCardController.cs_ and _ProjectileScript.cs_. _ThrowableCardController.cs_ is responsible for reading player input and when a the player presses a attack button (Mouse 1/2), making the actual weapon attack happen by instantiating poker card projectiles in the direction of the mouse. _ProjectileScript.cs_ is responsible for the behaviour of a single poker card projectile.
 ### Methods
-_ThrowableCardController.cs_: **void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_.
+_ThrowableCardController.cs_: <br>
+**void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_.
 _ProjectileScript.cs_:<br>
 **void ModifyDamageMultiplicative(float damageCoefficient)** - Modifies the poker card's damage multiplicatively, e.g. if the base damage of a projectile is 10, and _damageCoefficient_ is 2, then the resulting final damage value would be 10 * 2 = 20.
+**void ModifyDamageAdditive(float damageValue)** - Modifies the poker card's damage additively, e.g. if the base damage of a projectile is 10, and _damageValue_ is 2, then the resulting final damage value would be 10 + 2 = 12.
 ### Notes
 Looking for the information about the health UI and how it works? See the [UI#player-health-mana-ui](https://github.com/AURUM-Interactive/RouletteJourney/wiki/UI#player-health-mana-ui).
