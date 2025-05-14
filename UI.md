@@ -4,9 +4,9 @@ This section covers how the player information UI works.
 The entirety of the player UI is contained in the _UserInterface_ prefab, with each specific part of the UI being a seperate gameObject rendered on a shared canvas.
 ## Health & Mana UI
 ### Scripts
-None.
+_PlayerMain.cs_
 ### Description
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere erat ut purus accumsan, eget porta eros vulputate. Nunc posuere congue est, in luctus magna tincidunt sed. Nullam at nisi a sem tincidunt luctus. Etiam accumsan mauris vitae turpis condimentum pulvinar sed porta urna. Suspendisse consectetur magna ac dolor imperdiet, id imperdiet turpis aliquam. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed non blandit nisl. Etiam a ullamcorper sapien. Mauris iaculis nulla sem, vitae ultrices ex scelerisque quis. Pellentesque quis dictum quam. Integer at tellus vel nunc aliquet scelerisque. Etiam vitae dui purus.
+Currently, the health and mana bars are implemented as Unity Sliders with the _minValue_ parameter set to 0 and _maxValue_ set to the maximum player health/mana, and the current value of both health and mana is updated by the _playerMain.cs_ script.
 ### Notes
 See [Player mechanics#Health](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Player-mechanics#health) for information about the health system.<br>
 See [Player mechanics#Mana](https://github.com/AURUM-Interactive/RouletteJourney/wiki/Player-mechanics#mana) for information about the mana system.
