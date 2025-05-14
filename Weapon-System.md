@@ -11,7 +11,7 @@ This section covers how throwable poker cards work.
 The throwable poker card weapon is made up of two scripts named _ThrowableCardController.cs_ and _ProjectileScript.cs_. _ThrowableCardController.cs_ is responsible for reading player input and when a the player presses a attack button (Mouse 1/2), making the actual weapon attack happen by instantiating poker card projectiles in the direction of the mouse. _ProjectileScript.cs_ is responsible for the behaviour of a single poker card projectile.
 ### Methods
 _ThrowableCardController.cs_: <br>
-**void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_.
+**void TakeDamage(int damageAmount)** - Decreases the health value by _damageAmount_. <br>
 <br>
 _ProjectileScript.cs_:<br>
 **void ModifyDamageMultiplicative(float damageCoefficient)** - Modifies the poker card's damage multiplicatively, e.g. if the base damage of a projectile is 10, and _damageCoefficient_ is 2, then the resulting final damage value would be 10 * 2 = 20. <br>
