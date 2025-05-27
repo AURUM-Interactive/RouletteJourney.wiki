@@ -23,15 +23,21 @@ To move, press W,A,S,D keys. There is no movement modifier key for running or si
 Game progress is achieved by walking through the level to the "Level Exit", marked as a green square with the text "Exit" over it. In between the player and the level exit are various kinds of enemies that will attack the player. The enemy types implemented in the game are described below:
 
 **Melee**
+
 ![Joker-front](https://github.com/user-attachments/assets/5439d42c-7ede-4405-b83c-eec7f04ca69f)
+
 This enemy is a simple close combat enemy, that will walk towards the player when it has visual contact, and will ram into the player to deal damage.
 
 **Ranged**
+
 ![Run](https://github.com/user-attachments/assets/71f74fb1-6249-41bb-9c57-5fbcc8efd84c)
+
 This enemy is a ranged enemy, that deals damage from afar when it can see the player. This enemy will try to keep it's distance from the player, to avoid death.
 
 **Wandering**
+
 ![RoamEnemy](https://github.com/user-attachments/assets/68b503e8-c1bd-4738-a937-a497b528f045)
+
 This enemy walks around the map aimlessly, hoping to walk into the player and explode, dealing damage.
 
 At this moment in time, all enemies die from a single card projectile hitting them.
