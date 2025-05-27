@@ -24,19 +24,19 @@ Game progress is achieved by walking through the level to the "Level Exit", mark
 
 **Melee**
 
-![Joker-front](https://github.com/user-attachments/assets/5439d42c-7ede-4405-b83c-eec7f04ca69f)
+![Joker](https://github.com/user-attachments/assets/5439d42c-7ede-4405-b83c-eec7f04ca69f)
 
 This enemy is a simple close combat enemy, that will walk towards the player when it has visual contact, and will ram into the player to deal damage.
 
 **Ranged**
 
-![Run](https://github.com/user-attachments/assets/71f74fb1-6249-41bb-9c57-5fbcc8efd84c)
+![Wizard](https://github.com/user-attachments/assets/71f74fb1-6249-41bb-9c57-5fbcc8efd84c)
 
 This enemy is a ranged enemy, that deals damage from afar when it can see the player. This enemy will try to keep it's distance from the player, to avoid death.
 
 **Wandering**
 
-![RoamEnemy](https://github.com/user-attachments/assets/68b503e8-c1bd-4738-a937-a497b528f045)
+![RoamEnemy](https://github.com/user-attachments/assets/7f24ec27-f7bb-49ae-9928-aee0f595d85d)
 
 This enemy walks around the map aimlessly, hoping to walk into the player and explode, dealing damage.
 
