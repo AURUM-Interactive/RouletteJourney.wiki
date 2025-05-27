@@ -34,8 +34,4 @@ This enemy is a ranged enemy, that deals damage from afar when it can see the pl
 <Wandering enemy picture here>
 This enemy walks around the map aimlessly, hoping to walk into the player and explode, dealing damage.
 
-**Turret**
-<Turret enemy picture here>
-This enemy does not move, but otherwise attacks the player at a range just like the ranged enemy.
-
 At this moment in time, all enemies die from a single card projectile hitting them.
