@@ -2,7 +2,8 @@
 
 Upon starting the game, the user is prompted with the main menu. The main menu contains three buttons - "Play" for starting the game, "Options" for configuring the game, and "Exit" for closing it. The user may edit the game options by clicking the "Options" button and changing the settings, then applying them.
 
-<Screenshot here>
+[readme-cover]: https://github.com/AURUM-Interactive/RouletteJourney/blob/main/Images/MainMenuSC.png
+![readme-cover]
 
 ## Gameplay
 
