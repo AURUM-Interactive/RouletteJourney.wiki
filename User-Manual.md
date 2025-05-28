@@ -8,15 +8,15 @@ Upon starting the game, the user is prompted with the main menu. The main menu c
 
 After clicking "Play", the player is put in the first level of the game. In the center of the screen, is the player character (white little guy).
 
-<Screenshot here>
+![Picture of the starting level](https://github.com/AURUM-Interactive/RouletteJourney/blob/main/Images/screenshot1.png?raw=true)
 
 In the bottom of the screen is the "Card Hand" which contains (or will later contain) cards that the player can use, or that are automatically applied, to aid or hurt the player. Also at the bottom of the screen are the player's Health and Mana statistics. Both the player health and mana regenerate automatically.
 
-<UI Screenshot here>
+![Card hand and player stats](https://github.com/AURUM-Interactive/RouletteJourney/blob/main/Images/screenshot2.png?raw=true)
 
 To move, press W,A,S,D keys. There is no movement modifier key for running or similar. The player can shoot cards towards the location of the mouse cursor, by clicking Mouse Left Click (single shot) or Mouse Right Click (Triple shot). Shooting costs Mana. Consumable cards (cards with a green button attached to them) can be used by left clicking on the "Use" button at any point.
 
-<Card screenshot here>
+![Picture of a card with a green "Use" button](https://github.com/AURUM-Interactive/RouletteJourney/blob/main/Images/screenshot3.png?raw=true)
 
 ## Progressing
 
